@@ -21,4 +21,5 @@ A personal portfolio website built with HTML, CSS, and JavaScript to showcase my
 3. **Skills** - Technologies I know
 4. **Projects** - My work showcase
 5. **Contact** - Get in touch section
-Made with by Tooba | CodeAlpha Internship
+   
+Made by Tooba Shahid | CodeAlpha Internship
